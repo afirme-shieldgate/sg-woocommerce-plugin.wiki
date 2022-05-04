@@ -78,27 +78,28 @@ Al habilitar nuestro plugin en el administrador de WooCommerce, tendremos alguna
 
 Las opciones a configurar son las siguientes:
 
-- **Entorno de pruebas:** Cuando está habilitado, el plugin apuntará al servidor de pruebas de Shieldgate.
+**Entorno de pruebas:** Cuando está habilitado, el plugin apuntará al servidor de pruebas de Shieldgate.
 
-- **Habilitar LinkToPay:** Si se selecciona, LinkToPay (transferencia bancaria, efectivo) se puede utilizar para pagar.
+**Habilitar LinkToPay:** Si se selecciona, LinkToPay (transferencia bancaria, efectivo) se puede utilizar para pagar.
 
-- **Título:** Esta opción configura el texto que verá el cliente en la ventana de pago junto al logo de Shieldgate.
+**Título:** Esta opción configura el texto que verá el cliente en la ventana de pago junto al logo de Shieldgate.
 
-- **Mensaje del cliente:** Esta opción configura el mensaje que verá el cliente en la ventana de pago cuando seleccione Shieldgate como método de pago.
+**Mensaje del cliente:** Esta opción configura el mensaje que verá el cliente en la ventana de pago cuando seleccione Shieldgate como método de pago.
 
-- **Idioma de pago:** Esta opción selecciona el idioma que se mostrará en la ventana de pago. Las opciones disponibles son español, portugués e inglés (por defecto).
+**Idioma de pago:** Esta opción selecciona el idioma que se mostrará en la ventana de pago. Las opciones disponibles son español, portugués e inglés (por defecto).
 
-- **Tipo de cuotas:** Seleccione el tipo de cuotas que se habilitarán en la pantalla de pago (Solo en pago con tarjeta).
+**Tipo de cuotas:** Seleccione el tipo de cuotas que se habilitarán en la pantalla de pago (Solo en pago con tarjeta).
 
-- **App Code Client:** Identificador único en Shieldgate.
+**App Code Client:** Identificador único en Shieldgate.
 
-- **App Key Client:** Clave utilizada para cifrar la comunicación con Shieldgate.
+**App Key Client:** Clave utilizada para cifrar la comunicación con Shieldgate.
 
-- **App Code Server:** Identificador único en el servidor Shieldgate.
+**App Code Server:** Identificador único en el servidor Shieldgate.
 
-- **App Key Server:** Clave utilizada para la comunicación con el servidor Shieldgate.
+**App Key Server:** Clave utilizada para la comunicación con el servidor Shieldgate.
 
 ## 5.- Seleccionar el Plugin en el Checkout de la Tienda
+
 Cuando tengamos nuestro plugin activado y configurado en WooCommerce, lo veremos disponible para ser seleccionado por los clientes en la página de Checkout de nuestra tienda.
 
 Simplemente selecciónelo, complete los Detalles de facturación y haga clic en el botón Realizar pedido.
@@ -106,6 +107,7 @@ Simplemente selecciónelo, complete los Detalles de facturación y haga clic en 
 Al hacer clic llegaremos a la ventana Order-Pay o Pay For Order en la que veremos un resumen de nuestro pedido. Se mostrará el botón Pagar con Tarjeta y/o Pagar con Efectivo/Transferencia Bancaria, que abrirá el proceso de pago.
 
 ## 6.Proceso para Hacer un Reembolso
+
 El proceso de reembolso comenzará en la ventana principal de administración de Wordpress.
 
 Seleccionamos la pestaña WooCommerce y hacemos clic en la opción Pedidos.
@@ -117,6 +119,7 @@ En el detalle del artículo encontraremos el botón **Reembolso**, hacemos clic 
 Tecleamos la cantidad a reembolsar y hacemos clic en el botón **Reembolso vía Shieldgate**. El estado dentro de WooCommerce cambiará y también lo hará el estado en la puerta de enlace.
 
 ## 7. Configuración del Webhook
+
 El complemento incluye la funcionalidad de un webhook para recibir las actualizaciones de transacciones que se realizan. Este webhook recibe notificaciones de transacciones y las actualiza en el administrador y la base de datos de WooCommerce.
 
 Para configurarlo, el comercio debe proporcionar a su asesor comercial de **Shieldgate** la dirección donde está instalado el webhook, la url estará en el siguiente formato: https://{{URL-COMMERCE}}/wp-json/shieldgate/webhook/v1/params.
